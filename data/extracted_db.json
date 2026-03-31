@@ -1,0 +1,150 @@
+{
+  "string": {
+    "text": "string",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"total_amount\": \"\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "d3ee84d8": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "3a235d14": {
+    "text": "1\nGRAINS PAN BREAD\n20,500\n1\nICED HIBISCUS LYCHEE TEA\n37,000\nTOTAL 57,500\nGIFT50 50,000 811923270311\nCASH 7,500\nCHANGE 0\n",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"57,500\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "9ab98b40": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "total_amount": "7.00",
+      "date": "",
+      "vendor_name": "",
+      "receipt_id": ""
+    }
+  },
+  "b28c1d36": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "911b8a2a": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "84cb2fea": {
+    "text": "Burger King\nMain Street\ndate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "3f8be5e5": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "ee61d7a6": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "8fb3c5b8": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "b1405d97": {
+    "text": "Burger King\nMain Street\nDate: 01/01/2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "7422b424": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"7.00\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "023e100f": {
+    "filename": "WhatsApp Image 2026-03-31 at 1.16.27 AM.jpeg",
+    "ocr_text": "INV-000125\nDate : 12-May-2021\nZetran Corporation\nzetran\nGSTIN: 123456789321456\nBill to\nShipping to\nAdditional Details\nRakesh Enterprises\nRakesh Enterprises\nPO Bill No: 9751\nAddress: Znd Floor; 12th Main\nAddress; Znd Floor; 12th Main\nEway Bill No: 0845 6845 2013\nRoad\nSector\nMysore,\nRoad, Sector\nMysore,\nVehicle No: TN-38-AY-5143\nKarnataka, 570001\nKarnataka; 570001\nGSTIN: 123456789321456\nGSTIN: 123456789321456\nItem Description \nHSN\nOty\nItem Rate\nDiscount\nTax\nAmount\nWashing Machine\n2KG Samsung\n845011\n713,290\n1300\n2392 .2\n14,382.2\nFully Automatic\n10m\n189\"\nRefridgerator\n98L\nDirect Cool Single\n29033919\n<15,990\n1500\n2878.2\n17,368.2\nDoor\nStar\n1074\n1842\nTotal\n29280\n72,800\n75,270.44\n731,750.4\nBank Details\nShipping Detalls\n500.00\nAccount Number:\n123455667788990\nIFSC code:\nSBINOOO0BII\nTotal Amount\n832,250.4\nBank\nBranch;\nState Bank of Indla, AVANIGADDA\nScan & Pay\nprasathupi@paytm\nScan with your\npayment (0 make\npayment\nAuthorised Signature\nTerms & Notes\nReturn and replace of order is vaild only\nwithin\ndays\nDeclaration\nShoppingl\nDemo and Installation will be done within\nday:\nPowered by\nmyBooks\nNo.12, Market streel N.G0. Colony;\nMobile: 9876543210\nAdambakkam; Chennal, Tamil Nadu 600088\"\nPhone: 9876543210\nWebsite: WWW zetran com\nHappy-",
+    "extracted_data": {
+      "raw_output": "\"total_amount\": \"832,250.4\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\""
+    }
+  },
+  "a4798cef": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "total_amount": "7.00",
+      "date": "01-Jan-2023",
+      "vendor_name": "Burger King",
+      "receipt_id": "12"
+    }
+  },
+  "635429b2": {
+    "filename": "invoice_format_2-inch.png",
+    "ocr_text": "SLEEK BILL\nNirmal Vijay; Panchshil SquareTapovan Road, Camp, Amravati,\n444602. IN\nPHONE\n+911234567890\nGSTIN : Z7AAFCV2449G127\nBill No: IN-15\nDate: 23 - Jan\n2025\nSN\nItem\nPrice\nAmt\nOrange Powder\n400.00\n448.00\nWalnuts 506 Tax\n100.0O\n105.00\nItem\nCoin 396 Tax Item\n100.0Q\n103.0\nRose Water\n150.00\n150.00\nGlicerene\n50.00\n50.00\nCheese 1256 Tax\n10o.00\n11200\nItem\nSubtotal\n900.00\nIGST at 0%\n0.0o\nIGST at 380\n3.00\nIG3Ta530\n5.00\nIGST at 128\n60.00\nTOTAL\n{968.00\nThank You\n]\noty",
+    "extracted_data": {
+      "total_amount": "900.00",
+      "date": "",
+      "vendor_name": "SLEEK BILL",
+      "receipt_id": ""
+    }
+  },
+  "d5e190aa": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "total_amount": "7.00",
+      "date": "01-Jan-2023",
+      "vendor_name": "Burger King",
+      "receipt_id": "12"
+    }
+  },
+  "720174bc": {
+    "text": "KFC\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "total_amount": "7.00",
+      "date": "01-Jan-2023",
+      "vendor_name": "KFC",
+      "receipt_id": "12"
+    }
+  },
+  "9bef583a": {
+    "filename": "invoice_format_2-inch.png",
+    "ocr_text": "SLEEK BILL\nNirmal Vijay; Panchshil SquareTapovan Road, Camp, Amravati,\n444602. IN\nPHONE\n+911234567890\nGSTIN : Z7AAFCV2449G127\nBill No: IN-15\nDate: 23 - Jan\n2025\nSN\nItem\nPrice\nAmt\nOrange Powder\n400.00\n448.00\nWalnuts 506 Tax\n100.0O\n105.00\nItem\nCoin 396 Tax Item\n100.0Q\n103.0\nRose Water\n150.00\n150.00\nGlicerene\n50.00\n50.00\nCheese 1256 Tax\n10o.00\n11200\nItem\nSubtotal\n900.00\nIGST at 0%\n0.0o\nIGST at 380\n3.00\nIG3Ta530\n5.00\nIGST at 128\n60.00\nTOTAL\n{968.00\nThank You\n]\noty",
+    "extracted_data": {
+      "total_amount": "900.00",
+      "date": "",
+      "vendor_name": "SLEEK BILL",
+      "receipt_id": ""
+    }
+  },
+  "97502b66": {
+    "filename": "WhatsApp Image 2026-03-31 at 01.16.27.jpeg",
+    "ocr_text": "INV-000125\nDate : 12-May-2021\nZetran Corporation\nzetran\nGSTIN: 123456789321456\nBill to\nShipping to\nAdditional Details\nRakesh Enterprises\nRakesh Enterprises\nPO Bill No: 9751\nAddress: Znd Floor; 12th Main\nAddress; Znd Floor; 12th Main\nEway Bill No: 0845 6845 2013\nRoad\nSector\nMysore,\nRoad, Sector\nMysore,\nVehicle No: TN-38-AY-5143\nKarnataka, 570001\nKarnataka; 570001\nGSTIN: 123456789321456\nGSTIN: 123456789321456\nItem Description \nHSN\nOty\nItem Rate\nDiscount\nTax\nAmount\nWashing Machine\n2KG Samsung\n845011\n713,290\n1300\n2392 .2\n14,382.2\nFully Automatic\n10m\n189\"\nRefridgerator\n98L\nDirect Cool Single\n29033919\n<15,990\n1500\n2878.2\n17,368.2\nDoor\nStar\n1074\n18\"2\nTotal\n29,280\n72,800 \n75,270.44\n731,750.4\nBank Details\nShipping Detalls\n500.00\nAccount Number:\n123455667788990\nIFSC code:\nSBINOOO0BII\nTotal Amount\n832,250.4\nBank\nBranch;\nState Bank of Indla, AVANIGADDA\nScan & Pay\nprasathupi@paytm\nScan with your\npayment (0 make\npayment\nAuthorised Signature\nTerms & Notes\nReturn and replace of order is vaild only\nwithin\ndays\nDeclaration\nShoppingl\nDemo and Installation will be done within\nday:\nPowered by\nmyBooks\nNo.12, Market streel N.G0. Colony;\nMobile: 9876543210\nAdambakkam; Chennal, Tamil Nadu 600088\"\nPhone: 9876543210\nWebsite: WWW zetran com\nHappy-",
+    "extracted_data": {
+      "total_amount": "29",
+      "date": "12-May-2021",
+      "vendor_name": "Zetran Corporation",
+      "receipt_id": ""
+    }
+  },
+  "aa7dfa33": {
+    "text": "Burger King\nMain Street\nDate: 01-Jan-2023\nOrder #12\nBurger: $5.00\nFries: $2.00\nTotal Amount: $7.00",
+    "extracted_data": {
+      "total_amount": "7.00",
+      "date": "01-Jan-2023",
+      "vendor_name": "Burger King",
+      "receipt_id": "12"
+    }
+  }
+}

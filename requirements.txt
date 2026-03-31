@@ -1,0 +1,13 @@
+torch
+transformers
+peft
+datasets
+accelerate
+fastapi
+uvicorn
+streamlit
+pydantic
+python-multipart
+scikit-learn
+Pillow
+easyocr

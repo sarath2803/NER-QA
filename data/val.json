@@ -1,0 +1,202 @@
+[
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nSTIX CINNAMON \n 1 \n 19,000 \n 19,000 \n CINNAMON SUGAR \n 1 \n 17,000 \n 17,000 \n TRIPPLE CHEESE \n 1 \n 17,000 \n 17,000 \n SUB TOTAL 53,000 \n GRAND TOTAL 53,000 \n VISA 1851 53,000 \n CHANGE DUE 0",
+    "completion": "{\"total_amount\": \"53,000\", \"date\": \"\", \"vendor_name\": \"STIX CINNAMON\", \"receipt_id\": \"1851\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nSOGOGI JAPCHAE \n 1 \n 150,000 \n GONG GIBAB \n 7 \n 105,000 \n CHULPAN CHEESE DAK GALBI \n 1 \n 230,000 \n CREAM TEOK PO KI \n 1 \n 95,000 \n EL KEUN HWANGTAE \n 1 \n 120,000 \n SUNDUBU(TUKBEGI) CHAM KKOT SAL \n 2 \n 620,000 \n U SAM GYEOP \n 2 \n 290,000 \n U SEOL \n 2 \n 390,000 \n U SAM GYEOP \n 1 \n 0 \n ICE COFFE MIX \n 3 \n 0 \n ICE BLACK COFFE \n 1 \n 0 \n Sub Total 2,000,000 \n Service 140,000 \n Tax 212,460 \n Discount 0 \n TOTAL 2,352,460 \n Card 2,352,460 \n CHANGE 0",
+    "completion": "{\"total_amount\": \"2,352,460\", \"date\": \"\", \"vendor_name\": \"SOGOGI JAPCHAE\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nK7 1217 \n 39,091 \n ADD CHICKEN BOX \n 909 \n Subtotal 40,000 \n PB1 (10%) 4,000 \n Total 44,000 \n Cash Rp. 50,000 \n Change Rp. 6,000",
+    "completion": "{\"total_amount\": \"44,000\", \"date\": \"\", \"vendor_name\": \"K7 1217\", \"receipt_id\": \"1217\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Tahu Ikan Oma Giok \n 20,000 \n TOTAL 20,000 \n CASH 20,000 \n CHANGED 0",
+    "completion": "{\"total_amount\": \"20,000\", \"date\": \"\", \"vendor_name\": \"Tahu Ikan Oma Giok\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nBASO TAHU \n 1 \n 43.636 \n 43.636 \n NASI PUTIH \n 1 \n 6.000 \n 6.000 \n TOTAL 49.636 \n TAX 10.00 % 4.964 \n GRAND TOTAL 54.600 \n TUNAI 60.100 \n KEMBALI 5.500",
+    "completion": "{\"total_amount\": \"54.600\", \"date\": \"\", \"vendor_name\": \"BASO TAHU\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n2 \n CHOCOLATE ECLAIR \n 26,000 \n TOTAL 26,000 \n CASH 26,000 \n CHANGE 0",
+    "completion": "{\"total_amount\": \"26,000\", \"date\": \"\", \"vendor_name\": \"CHOCOLATE ECLAIR\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nKopi Susu Kolonel \n 1 \n 23.000 \n Total 23.000 \n Tunai 50.000 \n Kembali 27.000",
+    "completion": "{\"total_amount\": \"23.000\", \"date\": \"\", \"vendor_name\": \"Kopi Susu Kolonel\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n KaraageCurryTeishoku \n 69,000 \n 1 \n Lemon Plate \n 19,000 \n 1 \n Ocha Hot \n 15,000 \n SUBTOTAL 103,000 \n Service 7,725 \n PB1 11,073 \n TOTAL 121,798 \n Total item 3 \n Total Qty 3",
+    "completion": "{\"total_amount\": \"121,798\", \"date\": \"\", \"vendor_name\": \"KaraageCurryTeishoku\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nArem Arem \n 2 \n 12.000 \n 24.000 \n Pepenero Pastel \n 2 \n 15.000 \n 30.000 \n Subtotal Rp 54.000 \n Tax (10.0%) Rp 5.400 \n Total Rp 59.400 \n Cash Rp 100.000 \n Change Rp 40.600",
+    "completion": "{\"total_amount\": \"Rp 59.400\", \"date\": \"\", \"vendor_name\": \"Arem Arem\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n2 \n Mineral Water \n 18 000 \n 1 \n Teh Tawar Dingin \n 11.000 \n 2 \n Soto Betawi \n 116.000 \n 1 \n NASI PUTIH \n 9.000 \n Subtotal 154 000 \n Servi Charge 5/ 7 700 \n Pajak Rest 10> 16 170 \n Total 177.870 \n 6",
+    "completion": "{\"total_amount\": \"177.870\", \"date\": \"\", \"vendor_name\": \"Mineral Water\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nICED TT \n 20,000 \n TOTAL 20,000 \n CASH 50,000 \n CHANGE 30,000",
+    "completion": "{\"total_amount\": \"20,000\", \"date\": \"\", \"vendor_name\": \"ICED TT\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n2 \n Serbu 1 \n 40.000 \n 2 \n Choco Peanut Bread \n 20.000 \n TOTAL 60.000 \n CASH 60.000 \n CHANGED 0",
+    "completion": "{\"total_amount\": \"60.000\", \"date\": \"\", \"vendor_name\": \"Serbu 1\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nCha Keaw L... \n x2 \n 60.000 \n Cha Keaw L... \n x2 \n 60.000 \n BCA PAY... (100%) 60.000) \n Total 60.000 \n EDC 60.000",
+    "completion": "{\"total_amount\": \"60.000\", \"date\": \"\", \"vendor_name\": \"Cha Keaw L...\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nThai Iced T. .x1 \n 20.000 \n Subtotal 20.000 \n Total 20.000 \n Cash 20.000 \n Change 0",
+    "completion": "{\"total_amount\": \"20.000\", \"date\": \"\", \"vendor_name\": \"\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nSTIX CINNAMON \n 1 x \n 19,000 \n 19,000 \n TRIPPLE CHEESE \n 1 x \n 17,000 \n 17,000 \n SUB TOTAL 36,000 \n GRAND TOTAL 36,000 \n MASTER 4607 36,000 \n CHANGE DUE 0",
+    "completion": "{\"total_amount\": \"36,000\", \"date\": \"\", \"vendor_name\": \"STIX CINNAMON\", \"receipt_id\": \"4607\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n AOP Seafood \n 85,000 \n 1 \n Omurice Katsu Curry \n 95,000 \n 1 \n Earl Gray Tea \n 35,000 \n 1 \n Hot Tea \n 25,000 \n SUBTOTAL 240,000 \n Service 21,600 \n PB1 26,160 \n TOTAL 287,760",
+    "completion": "{\"total_amount\": \"287,760\", \"date\": \"\", \"vendor_name\": \"AOP Seafood\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n SB 1 OR \n 28,636 \n 1 \n Chokocha Flt \n 13,636 \n 1 \n Bbq Bento \n 13,636 \n Sub Total 55,908 \n P.Rest 10 % 5,592 \n Total 61,500 \n Cash 70,000 \n Kembali 8,500 \n 3 Items,",
+    "completion": "{\"total_amount\": \"61,500\", \"date\": \"\", \"vendor_name\": \"SB 1 OR\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n <FC Winger HC \n 20,000 \n 1 \n CHARGE TA \n 909 \n Sub Total 20,909 \n P.Rest 10 % 2,091 \n Total 23,000 \n Cash 25,000 \n Kembali 2,000 \n 2 Items,",
+    "completion": "{\"total_amount\": \"23,000\", \"date\": \"\", \"vendor_name\": \"<FC Winger HC\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nEnting2 Dua Bandeng Ori \n 31.000 \n 01069 \n 1 \n 31.000 \n TAHU BAKSO Grg Ayam VC [biji \n 68.000 \n 07165 \n 10 \n 6.800 \n QTY 11 \n ITEMS 2 \n TOTAL 99.000 \n KARTU 99.000",
+    "completion": "{\"total_amount\": \"99.000\", \"date\": \"\", \"vendor_name\": \"Enting2 Dua Bandeng Ori\", \"receipt_id\": \"01069\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nIce Lemon Tea \n 13,636 \n - \n Gyro Platter Regular \n 50,000 \n Subtotal 63,636 \n PB1-TAX Tax 6,364 \n For Here Total 70,000 \n Cash 70,000",
+    "completion": "{\"total_amount\": \"70,000\", \"date\": \"\", \"vendor_name\": \"Ice Lemon Tea\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n REDBEAN BRE/D \n 9,000 \n 1 \n FRANKFRUT S/USAGE ROLL \n 12,000 \n TOTAL 21,000 \n CASH 50,000 \n CHANGE 29,000",
+    "completion": "{\"total_amount\": \"21,000\", \"date\": \"\", \"vendor_name\": \"REDBEAN BRE/D\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Mango Lemon Tea \n Rp 29,090 \n 1 \n Sliders Set \n Rp 113,636 \n 1 \n Chicken Vege Rice Bowl \n Rp 86,363 \n 1 \n Discount BCA 15% \n -Rp 34,363 \n Net Total: Rp 194,726 \n Srv Ch Rp 9,736 \n TAX Rp 20,446 \n TOTAL: Rp 224,908 \n Visa Rp 224,908",
+    "completion": "{\"total_amount\": \"Rp 224,908\", \"date\": \"\", \"vendor_name\": \"Mango Lemon Tea\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Nasi (MLY) \n 6.000 \n Subtotal 6.000 \n TOTAL 6.000 \n Go-Pay static QR 6.000",
+    "completion": "{\"total_amount\": \"6.000\", \"date\": \"\", \"vendor_name\": \"Nasi (MLY)\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Choco Cheese \n 13,636 \n Exclusive Member Car -2,045 \n SubTotal: 13,636 \n Discount: -2,045 \n PB1: 1,159 \n Total: 12,750 \n cash: 12,750",
+    "completion": "{\"total_amount\": \"12,750\", \"date\": \"\", \"vendor_name\": \"Choco Cheese\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Sate Padang \n 25.000 \n Total 25.000 \n 1 \n Cash 25.000",
+    "completion": "{\"total_amount\": \"25.000\", \"date\": \"\", \"vendor_name\": \"Sate Padang\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1x \n 52.000 \n 52.000 \n Nasi CampurBali \n 1x \n 22.000 \n 22.000 \n Lemon \n SubTTL 74.000 \n TAX 7.400 \n CASH 81.400",
+    "completion": "{\"total_amount\": \"\", \"date\": \"\", \"vendor_name\": \"Nasi CampurBali\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1X \n S-Milk tea \n @17,000 \n 17,000 \n 100% \n PB1: 0 \n Subtotal: 17,000 \n Total: 17,000 \n Cash: 17,000 \n CHANGE: 0",
+    "completion": "{\"total_amount\": \"17,000\", \"date\": \"\", \"vendor_name\": \"S-Milk tea\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nNASI MERAH/PUTIH \n 1x \n 5.000 \n 5.000 \n SAYUR \n 2x \n 4.000 \n 8.000 \n KERUPUK/SAMBEL \n 1x \n 2.000 \n 2.000 \n AYAM \n 1x \n 14.000 \n 14.000 \n MINUMAN KEMASAN/REFILL \n 1x \n 6.000 \n 6.000 \n Total Rp. 35.000",
+    "completion": "{\"total_amount\": \"Rp. 35.000\", \"date\": \"\", \"vendor_name\": \"NASI MERAH/PUTIH\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1X \n M-Passion Fruit Mac \n 29,000 \n @29,000 \n 25% \n Less Ice \n PB1: 0 \n Subtotal: 29,000 \n Total: 29,000 \n Cash: 30,000 \n CHANGE: 1,000",
+    "completion": "{\"total_amount\": \"29,000\", \"date\": \"\", \"vendor_name\": \"M-Passion Fruit Mac\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n GRAINS PAN BREAD \n 20,500 \n 1 \n ICED HIBISCUS LYCHEE TEA \n 37,000 \n TOTAL 57,500 \n GIFT50 50,000 811923270311 \n CASH 7,500 \n CHANGE 0",
+    "completion": "{\"total_amount\": \"57,500\", \"date\": \"\", \"vendor_name\": \"GRAINS PAN BREAD\", \"receipt_id\": \"811923270311\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n3X \n @6500 \n TALAM UNGU \n 19,500 \n DISC ITEM -40.000% AMOUNT -7,800 \n 1X \n @0 \n MIKA KECIL \n 0 \n 4.00xITEMs \n SUBTOTAL 11,700 \n TOTAL 11,700 \n CASH 20,000 \n CHANGE 8,300",
+    "completion": "{\"total_amount\": \"11,700\", \"date\": \"\", \"vendor_name\": \"@6500\", \"receipt_id\": \"6500\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Seaweed Chicken \n 42,000 \n 0 \n 1 \n - Sedang \n ITEMS: 1 \n 42,000 \n Total 42,000 \n Pay Cash 50,000 \n Change: 8,000",
+    "completion": "{\"total_amount\": \"42,000\", \"date\": \"\", \"vendor_name\": \"Seaweed Chicken\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n XLB Org Pork 10x \n 78,000 \n 1 \n Sicito Babi \n 65,000 \n 1 \n Hotplate Tahu \n 58,000 \n 1 \n DF Fish Fillet Garlc \n 108,000 \n 1 \n LM Pork Belly \n 88,000 \n 1 \n Siew Mai \n 38,800 \n 5 \n Kwan Yin Cup \n 50,000 \n 1 \n Herbal Jelly \n 38,000 \n 1 \n Onde-Onde \n 38,000 \n ITEMS: 13 \n 561,800 \n Service charge 42,135 \n PB1 60,394 \n Total 664,329",
+    "completion": "{\"total_amount\": \"664,329\", \"date\": \"\", \"vendor_name\": \"Sicito Babi\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nISI CAMPUR \n 1 \n 43,636 \n 43.636 \n A.MINERAL BOTOL \n 1 \n 8.000 \n 8.000 \n TOTAL 51,636 \n TAX 10.00 % 5,164 \n GRAND TOTAL 56,800 \n TUNAI 110,000 \n KEMBALI 53.200",
+    "completion": "{\"total_amount\": \"56,800\", \"date\": \"\", \"vendor_name\": \"ISI CAMPUR\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nTHAI ICED TEA \n 1 \n @20.000 \n 20.000 \n SUB-TOTAL 20.000 \n GRANDTOTAL 20.000 \n CASH 20.000 \n CHANGED 0",
+    "completion": "{\"total_amount\": \"20.000\", \"date\": \"\", \"vendor_name\": \"THAI ICED TEA\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nTHAI ICED TEA (L) \n 1 \n 16,363 \n 16.363 \n Jumlah Item 1 \n Sub Total 16.363 \n Pajak Resto 1,636 \n Grand Total 17,999",
+    "completion": "{\"total_amount\": \"17,999\", \"date\": \"\", \"vendor_name\": \"THAI ICED TEA (L)\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Hulk Topper Package \n 100.000 \n TOTAL 100.000 \n CASH 100.000 \n CHANGED 0",
+    "completion": "{\"total_amount\": \"100.000\", \"date\": \"\", \"vendor_name\": \"Hulk Topper Package\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n2 \n KENTHIR 2 \n 42.000 \n 2 \n KOL GORENG \n 6.000 \n 2 \n TEH MANIS \n 8.000 \n Subtotal 56.000 \n Total 56.000 \n CASH 56.000 \n Kembalian 0",
+    "completion": "{\"total_amount\": \"56.000\", \"date\": \"\", \"vendor_name\": \"KENTHIR 2\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Peanut & Cheese \n 13,636 \n SubTotal: 13,636 \n PB1: 1,364 \n Total: 15,000 \n cash: 20,000 \n Change: 5,000",
+    "completion": "{\"total_amount\": \"15,000\", \"date\": \"\", \"vendor_name\": \"Peanut & Cheese\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nES KOPI SUSU \n 4 \n 72.000 \n Total 72.000 \n GoPay 72.000 \n Kembali 0",
+    "completion": "{\"total_amount\": \"72.000\", \"date\": \"\", \"vendor_name\": \"ES KOPI SUSU\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n Soft Ori 3 Top \n 17,272 \n Top Oreo \n 0 \n 0 \n Top Oreo \n Top Banana \n 0 \n SubTotal: 17,272 \n PB1: 1,727 \n Total: 18,999 \n cash: 18,999",
+    "completion": "{\"total_amount\": \"18,999\", \"date\": \"\", \"vendor_name\": \"Soft Ori 3 Top\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n BUBBLE GUM \n 18,182 \n Subtotal 18,182 \n PAJAK 10% 1,818 \n Total 20.000 \n 1 \n CASH 20.000",
+    "completion": "{\"total_amount\": \"20.000\", \"date\": \"\", \"vendor_name\": \"BUBBLE GUM\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nPKT TELOR/PERKEDEL \n 26,000 \n TERONG \n 12,000 \n PARU \n 23,000 \n SBL GR ATI/AMPLA \n 20,000 \n NESTLE 330 ML \n 8,000 \n 5.00 xITEMS \n SUBTOTAL 89,000 \n TAX 10% 8,900 \n TOTAL 97,900 \n CASH 100,000 \n CHANGE 2,100",
+    "completion": "{\"total_amount\": \"97,900\", \"date\": \"\", \"vendor_name\": \"PKT TELOR/PERKEDEL\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nGojek Chicken Chilli Sauce H \n 1 \n 95,000 \n Gojek Chicken Soy Sauce F \n 1 \n 180,000 \n Gojek French Fries \n 1 \n 70,000 \n Sub Total 345,000 \n Service 0 \n Tax 34,500 \n Discount 0 \n TOTAL 379,500",
+    "completion": "{\"total_amount\": \"379,500\", \"date\": \"\", \"vendor_name\": \"Gojek Chicken Chilli Sauce H\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nbeef C roll 3pcs \n 1 \n 10,000 \n 10,000 \n kaya bred \n 1 \n 15,000 \n 15,000 \n TOTAL 25,000 \n 2 \n CASH 100,000 \n CHANGE 75,000",
+    "completion": "{\"total_amount\": \"25,000\", \"date\": \"\", \"vendor_name\": \"beef C roll 3pcs\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nAIR MINERAL \n 7,000 \n TL 7,000 \n CASH 7,000",
+    "completion": "{\"total_amount\": \"7,000\", \"date\": \"\", \"vendor_name\": \"AIR MINERAL\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\nPopulaire Chocolate \n 1 \n 4,500 \n 4,500 \n Paddle Pop Choco Magma \n 1 \n 3,000 \n 3,000 \n Sub Total 7,500 \n Pajak Resto (10%) 750 \n Total Bayar 8,250 \n Uang Bayar 10,000 \n Total Kembalian 1,800 \n Free Kembalian 50",
+    "completion": "{\"total_amount\": \"8,250\", \"date\": \"\", \"vendor_name\": \"Populaire Chocolate\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n VANILLA CHOCO HEART CAKE \n 180,000 \n TOTAL 180,000 \n VISA CARD 180,000",
+    "completion": "{\"total_amount\": \"180,000\", \"date\": \"\", \"vendor_name\": \"VANILLA CHOCO HEART CAKE\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n4 \n Choco Devil \n 63,636 \n CP 360 Club Card -9,545 \n SubTotal: 63,636 \n Discount: -9,545 \n PB1: 5,409 \n Total: 59,500 \n cash: 100,000 \n 40,500 Change:",
+    "completion": "{\"total_amount\": \"59,500\", \"date\": \"\", \"vendor_name\": \"Choco Devil\", \"receipt_id\": \"\"}"
+  },
+  {
+    "instruction": "Extract receipt information (total_amount, date, vendor_name, receipt_id) from the following text into JSON format:\n\n1 \n GRILLED BABY POTATO (R \n 50,500 \n 1 \n TRUFFLE CREAM \n 76,000 \n 1 \n CARBONARA \n 70,500 \n 2 \n ORIGINAL BREWED TEA \n 46,000 \n SUBTTL 243,000 \n SVC CHG 6% 14,580 \n PB1 10% 25,758 \n TOTAL 283,338 \n VISA 283,338 \n 5962",
+    "completion": "{\"total_amount\": \"283,338\", \"date\": \"\", \"vendor_name\": \"GRILLED BABY POTATO (R\", \"receipt_id\": \"5962\"}"
+  }
+]
